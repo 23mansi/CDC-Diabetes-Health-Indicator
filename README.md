@@ -32,6 +32,3 @@ Python, Pandas, Seaborn, Matplotlib, Jupyter Notebook
 ## Limitations
 *	The data is balanced so the share of diabetes cases here do not reflect how common it is in the population
 *	Correlation does not causation
-
-•	The data is balanced so the share of diabetes cases here do not reflect how common it is in the population
-•	Correlation does not causation
